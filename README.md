@@ -28,8 +28,8 @@ Explorar si existe una relación entre la cantidad de **establecimientos educati
 │   ├── nivelEducativo.csv
 │   └── biblioteca.csv
 │
-├── Codigo_TP1_Labo.py          # Script principal
-└── README.md
+├── tp.py          # Script principal
+└── informe 
 ```
 
 ---
