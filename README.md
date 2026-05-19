@@ -1,4 +1,4 @@
-# 📚 Escuelas y Bibliotecas en Argentina
+# Escuelas y Bibliotecas en Argentina
 
 Análisis de la relación entre Establecimientos Educativos (EE) y Bibliotecas Populares (BP) en los departamentos de la República Argentina.
 
@@ -6,13 +6,13 @@ Análisis de la relación entre Establecimientos Educativos (EE) y Bibliotecas P
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Explorar si existe una relación entre la cantidad de **establecimientos educativos** y la cantidad de **bibliotecas populares** en cada departamento del país, cruzando además datos de **población** del Censo 2022.
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 .
@@ -34,7 +34,7 @@ Explorar si existe una relación entre la cantidad de **establecimientos educati
 
 ---
 
-## 🗃️ Fuentes de datos
+## Fuentes de datos
 
 | Dataset | Fuente | Descripción |
 |---|---|---|
@@ -44,7 +44,7 @@ Explorar si existe una relación entre la cantidad de **establecimientos educati
 
 ---
 
-## 🧩 Modelo Relacional
+## Modelo Relacional
 
 El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 
@@ -57,7 +57,7 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 
 ---
 
-## 📊 Análisis realizados
+## Análisis realizados
 
 ### Consultas SQL (via DuckDB)
 1. Cantidad de EE por nivel educativo y población etaria asociada, por departamento
@@ -73,7 +73,7 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 
 ---
 
-## 🔍 Principales hallazgos
+## Principales hallazgos
 
 - **Buenos Aires** lidera ampliamente en cantidad de BP, seguida por Santa Fe y Córdoba.
 - La relación máxima encontrada es de aproximadamente **1 BP por cada 55 EE**, en Rosario, Santa Fe.
@@ -83,7 +83,7 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 
 ---
 
-## 📝 Decisiones metodológicas
+## Decisiones metodológicas
 
 - Se eliminaron filas con valores nulos en columnas de relevancia.
 - Los grupos etarios asociados a niveles educativos se definieron como:
