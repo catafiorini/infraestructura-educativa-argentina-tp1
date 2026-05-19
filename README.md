@@ -3,7 +3,6 @@
 Análisis de la relación entre Establecimientos Educativos (EE) y Bibliotecas Populares (BP) en los departamentos de la República Argentina.
 
 > Trabajo Práctico 1 — Laboratorio de Datos | FCEyN, UBA — 1er Cuatrimestre 2025  
-> **Autores:** Catalina Fiorini · Emanuel Flores García · Mateo D. Williams
 
 ---
 
