@@ -98,4 +98,4 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 ---
 
 ## Informe
-El informe completo está disponible para descargar [aquí](Informe.pdf).
+El informe completo está disponible para descargar [aquí](TP1%20Labo/Informe.pdf).
