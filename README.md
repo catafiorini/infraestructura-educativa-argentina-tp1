@@ -57,36 +57,6 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 
 ---
 
-## ⚙️ Instalación y uso
-
-### Requisitos
-
-```bash
-pip install pandas matplotlib seaborn numpy duckdb
-```
-
-### Configuración de rutas
-
-Antes de correr el script, editá las rutas al inicio del archivo `Codigo_TP1_Labo.py` para que apunten a la ubicación de tus datos:
-
-```python
-# Línea ~22
-Tablas_Originales = "ruta/a/tu/carpeta/Tablas Originales/"
-```
-
-### Ejecución
-
-```bash
-python Codigo_TP1_Labo.py
-```
-
-Al correr el script se generan automáticamente:
-- Las tablas del modelo relacional en `Tablas Modelo/`
-- Los resultados de las 4 consultas SQL
-- Los 4 gráficos de análisis
-
----
-
 ## 📊 Análisis realizados
 
 ### Consultas SQL (via DuckDB)
