@@ -94,3 +94,8 @@ El modelo fue diseñado para estar en **3FN** y contiene las siguientes tablas:
 - Jardín maternal y Jardín de infantes se unificaron en un único nivel **Jardín**.
 - Secundario e INET se agruparon bajo **Secundaria**; SNU, SNU-INET y Cursos bajo **Superior**.
 - Para las visualizaciones se limitó la cantidad de departamentos mostrados (top 10–15) para mejorar la legibilidad.
+
+---
+
+## Informe
+El informe completo está disponible para descargar [aquí](Informe.pdf).
